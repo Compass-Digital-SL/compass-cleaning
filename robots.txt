@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://compass-cleaning.vercel.app/sitemap.xml
